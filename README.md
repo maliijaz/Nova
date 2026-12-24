@@ -54,6 +54,15 @@ Ask Nova to send an email once and it will create `data/email_config.json`. Open
 
 This file is gitignored and never leaves your PC.
 
+## Tests
+
+```bash
+pip install pytest requests
+pytest
+```
+
+The tests cover the calculator, the confirmation step for destructive actions, and local storage.
+
 ## Notes
 - Everything is free — no paid APIs or subscriptions anywhere in the stack; edge-tts and image generation are free with no signup, email just needs your own account's app password.
 - Destructive actions (shutdown, restart, closing an app, emptying Recycle Bin) always ask for confirmation first.
